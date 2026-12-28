@@ -1,0 +1,35 @@
+Column chart: Show total sales for each region. This compares a few categories.
+
+Bar chart: Rank sub-categories by total profit, highest first. This practises sorting.
+
+Stacked and 100% stacked column: Show yearly sales split by category, as values and then as percentages. This compares size with share.
+
+Stacked and 100% stacked bar: Show sales by region split by segment, in both forms. This shows each region's customer mix.
+
+Area chart: Show monthly sales over time, split by category. This shows how each part adds to the total.
+
+Line chart: Show the monthly profit trend, with a separate line for each year. Look for seasonal patterns.
+
+Scatter plot: Compare sales and profit, with one dot per order. Look for high-sales orders that made a loss.
+
+Pie chart: Show each segment's share of total sales, with percentage labels.
+
+Tree map: Show sales by sub-category, coloured by profit. Size and colour tell two different things.
+
+Donut chart: Show sales share by category, with total sales in the centre.
+
+Lollipop chart: Show total quantity sold in each city.
+
+Filter shelf: Show the top 5 cities by sales for 2026 only. Think about which filter Tableau applies first.
+
+Symbol map: Plot sales by city, using circle size for sales.
+
+Filled map: Shade each state by total profit.
+
+Funnel chart: Show the drop-off from Website Visits to Orders Won, in stage order.
+
+Packed bubble chart: Show sales by customer, with bigger bubbles for bigger buyers.
+
+Sets: Make a set of the top 5 customers by sales and compare their total with everyone else's.
+
+Parameters: Let the user choose N from 3 to 10 and show the top N sub-categories by sales.
