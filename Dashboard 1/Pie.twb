@@ -1,0 +1,1303 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0603.1643                               -->
+<workbook original-version='18.1' source-build='2026.2.0 (20262.26.0603.1643)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SingleValuePerNestSorting />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Orders (Sample Super Store)' inline='true' name='federated.0x2o3su133yaea1e75a9119f3yqb' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Sample Super Store' name='excel-direct.16vxigm14asl691h4imzp0lrjzhq'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/DATA ANALYST/Tableau/New folder/Sample Super Store.xls' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.16vxigm14asl691h4imzp0lrjzhq' name='Orders' table='[Orders$]' type='table'>
+          <columns gridOrigin='A1:W8400:no:A1:W8400:0' header='yes' outcome='2'>
+            <column datatype='integer' name='Row ID' ordinal='0' />
+            <column datatype='integer' name='Order ID' ordinal='1' />
+            <column datatype='date' name='Order Date' ordinal='2' />
+            <column datatype='string' name='Order Priority' ordinal='3' />
+            <column datatype='integer' name='Order Quantity' ordinal='4' />
+            <column datatype='real' name='Sales' ordinal='5' />
+            <column datatype='real' name='Discount' ordinal='6' />
+            <column datatype='string' name='Ship Mode' ordinal='7' />
+            <column datatype='real' name='Profit' ordinal='8' />
+            <column datatype='real' name='Unit Price' ordinal='9' />
+            <column datatype='real' name='Shipping Cost' ordinal='10' />
+            <column datatype='string' name='Customer Name' ordinal='11' />
+            <column datatype='string' name='City' ordinal='12' />
+            <column datatype='string' name='Zip Code' ordinal='13' />
+            <column datatype='string' name='State' ordinal='14' />
+            <column datatype='string' name='Region' ordinal='15' />
+            <column datatype='string' name='Customer Segment' ordinal='16' />
+            <column datatype='string' name='Product Category' ordinal='17' />
+            <column datatype='string' name='Product Sub-Category' ordinal='18' />
+            <column datatype='string' name='Product Name' ordinal='19' />
+            <column datatype='string' name='Product Container' ordinal='20' />
+            <column datatype='real' name='Product Base Margin' ordinal='21' />
+            <column datatype='date' name='Ship Date' ordinal='22' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:W8400:no:A1:W8400:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Row ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Row ID]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Row ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Order ID]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Order ID</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Order Date]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Order Date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order Priority</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Order Priority]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Order Priority</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order Quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Order Quantity]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Order Quantity</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Sales]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Sales</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Discount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Discount]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Discount</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ship Mode</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Ship Mode]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Ship Mode</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Profit]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Profit</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Unit Price</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Unit Price]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Unit Price</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Shipping Cost</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Shipping Cost]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Shipping Cost</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Customer Name]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Customer Name</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Zip Code</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Zip Code]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Zip Code</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer Segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Customer Segment]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Customer Segment</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product Category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product Category]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Product Category</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product Sub-Category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product Sub-Category]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Product Sub-Category</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product Name]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Product Name</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product Container</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product Container]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Product Container</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product Base Margin</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Product Base Margin]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Product Base Margin</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ship Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Ship Date]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Ship Date</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='grouping based on unit price' datatype='string' name='[Calculation_3058855098552320]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='if [Unit Price]&lt;=2500 then &apos;A&apos;&#13;&#10;ELSEIF [Unit Price]&lt;=5000 then &apos;B&apos;&#13;&#10;else &apos;C&apos;&#13;&#10;END' />
+      </column>
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='integer' name='[Order ID]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Row ID]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column datatype='string' name='[Zip Code]' role='dimension' semantic-role='[ZipCode].[Name]' type='nominal' />
+      <column caption='Orders' datatype='table' name='[__tableau_internal_object_id__].[Orders_46554B5ACF284FA4B700193739F7758F]' role='measure' type='quantitative' />
+      <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/rohit/AppData/Local/Temp/TableauTemp/#TableauTemp_1slut6m0n0keid1bkyxda03bjfx9.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/29/2026 04:37:34 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Row ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Row ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Row ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Orders</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8399</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Order ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order ID</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Orders</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3434</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Order Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order Date</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Orders</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1660</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order Priority</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Order Priority]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order Priority</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order Quantity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Order Quantity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order Quantity</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Orders</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>50</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sales</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7757</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Discount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Discount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Discount</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Ship Mode</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Ship Mode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Mode</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Profit</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Profit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Profit</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6147</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Unit Price</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Unit Price]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Unit Price</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>879</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Shipping Cost</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Shipping Cost]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Shipping Cost</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>741</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer Name</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1036</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1509</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Zip Code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Zip Code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Zip Code</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1651</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>49</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer Segment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer Segment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer Segment</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Category</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product Sub-Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product Sub-Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Sub-Category</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Name</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1451</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product Container</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product Container]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Container</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product Base Margin</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Product Base Margin]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Base Margin</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>52</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Ship Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Ship Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Date</remote-alias>
+              <ordinal>22</ordinal>
+              <family>Orders</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1679</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_46554B5ACF284FA4B700193739F7758F]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' rowDisplayCount='8399' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Region:nk]' palette='purple_10_0' type='palette'>
+            <map to='#7c4d79'>
+              <bucket>&quot;West&quot;</bucket>
+            </map>
+            <map to='#a5729b'>
+              <bucket>&quot;South&quot;</bucket>
+            </map>
+            <map to='#cd9bbc'>
+              <bucket>&quot;East&quot;</bucket>
+            </map>
+            <map to='#eec9e5'>
+              <bucket>&quot;Central&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Orders' id='Orders_46554B5ACF284FA4B700193739F7758F'>
+            <properties context=''>
+              <relation connection='excel-direct.16vxigm14asl691h4imzp0lrjzhq' name='Orders' table='[Orders$]' type='table'>
+                <columns gridOrigin='A1:W8400:no:A1:W8400:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='Row ID' ordinal='0' />
+                  <column datatype='integer' name='Order ID' ordinal='1' />
+                  <column datatype='date' name='Order Date' ordinal='2' />
+                  <column datatype='string' name='Order Priority' ordinal='3' />
+                  <column datatype='integer' name='Order Quantity' ordinal='4' />
+                  <column datatype='real' name='Sales' ordinal='5' />
+                  <column datatype='real' name='Discount' ordinal='6' />
+                  <column datatype='string' name='Ship Mode' ordinal='7' />
+                  <column datatype='real' name='Profit' ordinal='8' />
+                  <column datatype='real' name='Unit Price' ordinal='9' />
+                  <column datatype='real' name='Shipping Cost' ordinal='10' />
+                  <column datatype='string' name='Customer Name' ordinal='11' />
+                  <column datatype='string' name='City' ordinal='12' />
+                  <column datatype='string' name='Zip Code' ordinal='13' />
+                  <column datatype='string' name='State' ordinal='14' />
+                  <column datatype='string' name='Region' ordinal='15' />
+                  <column datatype='string' name='Customer Segment' ordinal='16' />
+                  <column datatype='string' name='Product Category' ordinal='17' />
+                  <column datatype='string' name='Product Sub-Category' ordinal='18' />
+                  <column datatype='string' name='Product Name' ordinal='19' />
+                  <column datatype='string' name='Product Container' ordinal='20' />
+                  <column datatype='real' name='Product Base Margin' ordinal='21' />
+                  <column datatype='date' name='Ship Date' ordinal='22' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='BAR'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' underline='true'>Total profit by Region</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders (Sample Super Store)' name='federated.0x2o3su133yaea1e75a9119f3yqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0x2o3su133yaea1e75a9119f3yqb'>
+            <column datatype='string' name='[Customer Segment]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Profit]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Customer Segment]' derivation='None' name='[none:Customer Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profit]' derivation='Sum' name='[sum:Profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <single-value-per-nest-shelf-sorts>
+            <single-value-per-nest-shelf-sort dimension-to-sort='[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Region:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Region:nk]' shelf='rows' />
+          </single-value-per-nest-shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0x2o3su133yaea1e75a9119f3yqb].[sum:Profit:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-weight' data-class='subtotal' scope='rows' value='bold' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' scope='rows' value='#000000' />
+            <format attr='font-size' scope='rows' value='12' />
+            <format attr='font-weight' scope='rows' value='bold' />
+            <format attr='font-style' scope='rows' value='italic' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Customer Segment:nk]' />
+              <text column='[federated.0x2o3su133yaea1e75a9119f3yqb].[sum:Profit:qk]' />
+              <text column='[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Customer Segment:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='11'>&lt;</run>
+                <run bold='true' fontsize='11'>[federated.0x2o3su133yaea1e75a9119f3yqb].[sum:Profit:qk]</run>
+                <run bold='true' fontsize='11'>&gt;</run>
+                <run bold='true' fontsize='11'>Æ&#10;</run>
+                <run bold='true' fontsize='11'><![CDATA[<[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Customer Segment:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Region:nk]</rows>
+        <cols>[federated.0x2o3su133yaea1e75a9119f3yqb].[sum:Profit:qk]</cols>
+      </table>
+      <simple-id uuid='{17021553-FEFD-46ED-9FE1-DDAF72B30C7A}' />
+    </worksheet>
+    <worksheet name='PIE'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders (Sample Super Store)' name='federated.0x2o3su133yaea1e75a9119f3yqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0x2o3su133yaea1e75a9119f3yqb'>
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[pcto:sum:Sales:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Region:nk]' />
+              <wedge-size column='[federated.0x2o3su133yaea1e75a9119f3yqb].[sum:Sales:qk]' />
+              <text column='[federated.0x2o3su133yaea1e75a9119f3yqb].[pcto:sum:Sales:qk]' />
+              <text column='[federated.0x2o3su133yaea1e75a9119f3yqb].[sum:Sales:qk]' />
+              <text column='[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Region:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{629249CD-3642-4233-8A5E-256E3939B618}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='BAR'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Customer Segment:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Customer Segment:nk]</field>
+            <field>[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Region:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BCF35082-2089-487C-90EB-992A7DFA1840}' />
+    </window>
+    <window class='worksheet' maximized='true' name='PIE'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Region:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0x2o3su133yaea1e75a9119f3yqb].[none:Region:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{5CD69F13-7F43-4136-86F8-2AC6558C41CA}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='BAR' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='PIE' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAS4ElEQVR4nO3dW2wbV3oH8P9cODO8jEiRkixZF9pWrFixjTiNs1mkcdDGSVCkgRdpn9KH
+      FshDH4p96VMf+lSgKNqiT20fWqRAi7SbG9DuNnu1kyb2+iontmLLWZt2IlKUKIsSL6J4Gw45
+      c/qglWytJFsXSjPD+X6AYJvXj9b8Z86cOTyHY4wxEOJSvNUFEGIlCgBxNQoAcTUKAHE1CgBx
+      NQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUK
+      AHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBx
+      NQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUK
+      AHE1CgBxNQoAcTUKAHE1CgBxNQoAcTUKgE0xxjAxMYFKpQLGGLLZ7PJ92WwWxWIRiUQCxWIR
+      09PTME0Tuq5bWLEziVYXQNamaRo4jsOlS5fQ1dWFRCKBU6dOoVAo4IMPPsDbb78NTdPw+eef
+      Q5ZlzMzM4KmnnrKk1rpeRz6dx/xsHpmpOZTmy6hVNehVHbVKDXpNxx/+0ffACdziD8+DEznw
+      kgBeEcHLAnhJAMdxu147BcCmPB4PYrEYnn76aZw/fx7lchmmaeLKlSvwer3QdR3pdBqvvfYa
+      Ll26hEQigXw+j5MnT+5oXYwx5O5nEb8VR3xsHPfHp1GYK6Cu18FMtuZzOA5ovFFb/0U5gOM5
+      8LIAMSBBbJMhBiTwkrBDn+IBCoBN5fN58DyPcrmMN998E+Pj40in03j11VcRj8fh9/vR398P
+      RVEwODgIjuOQy+V2pBZd0/HN6D3cGbmN+K04FjIFmKbZvDdgADMYjEoDRqWB2mwF4ABBESG2
+      yfCEFYgBaUeOEBxjbO3YElczDAOTt5MYu3ATty6MobJQ2fJrcRzw53/5/W3VwysipIgXUliB
+      4PVs67UeRkcAskKtUsPo59cx8pPLyExnAJvsHk2tAS1VhJYqQlQlyN0BeELyto8KFACbSafT
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
