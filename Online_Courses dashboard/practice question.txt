@@ -1,0 +1,23 @@
+Lollipop: Show total study hours for each course, highest first.
+
+Donut: Show each mode's share of total fee, with the total in the centre.
+
+Pie: Show the share of enrolments by source, with percentage labels.
+
+Scatter plot: Compare study hours and score for each enrolment, and add a trend line.
+
+100% stacked column: For each year, show the mix of enrolments by course category.
+
+Filter: Show the top 3 courses by fee for Online mode in 2026.
+
+Funnel: Show the drop-off from Ad Viewed to Enrolled, in stage order.
+
+Parameter: Let the user choose N from 3 to 10 and show the top N students by average score.
+
+Set: Make a set of the top 4 cities by total fee and compare their total with the rest.
+
+Calculated field (IF): Label each score "Distinction" (75 or more), "Pass" (50 to 74) or "Fail" (below 50), then count enrolments in each.
+
+Calculated field (IF with AND): Mark an enrolment "Certificate" if Completed is Yes and Score is at least 60, otherwise "No Certificate". Show the count by course.
+
+Dashboard: Combine the donut, funnel and 100% stacked column, plus a City filter for the charts that use Enrolments.

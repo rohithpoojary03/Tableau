@@ -1,0 +1,935 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1214.1327                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='44149f1866e7a9dd1050865a3776292641247ed2ce32350ccd6b7a365bd3354b' _.fcp.WorkbookFingerprinting.true...creator-author-id='44149f1866e7a9dd1050865a3776292641247ed2ce32350ccd6b7a365bd3354b' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='44149f1866e7a9dd1050865a3776292641247ed2ce32350ccd6b7a365bd3354b' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='44149f1866e7a9dd1050865a3776292641247ed2ce32350ccd6b7a365bd3354b' original-version='18.1' source-build='2026.3.3 (20263.26.1214.1327)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Enrolments (Online_Courses_Practice_Data)' inline='true' name='federated.1qqjqgx0nrkfhd1ae5rdg1p9jv3p' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Online_Courses_Practice_Data' name='excel-direct.104mpdd10sx5301caqzz70fxzije'>
+            <connection class='excel-direct' cleaning='yes' compat='no' dataRefreshTime='' filename='C:/DATA ANALYST/Tableau/Online_Courses dashboard/Online_Courses_Practice_Data.xlsx' interpretationMode='1' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.104mpdd10sx5301caqzz70fxzije' name='Enrolments' table='[Enrolments$]' type='table'>
+          <columns gridOrigin='A1:M351:no:A1:M351:1' lost='0' outcome='1' processed='2100'>
+            <column datatype='integer' name='Enrolment ID' ordinal='0' />
+            <column datatype='date' name='Enrol Date' ordinal='1' />
+            <column datatype='string' name='City' ordinal='2' />
+            <column datatype='string' name='Course Category' ordinal='3' />
+            <column datatype='string' name='Course' ordinal='4' />
+            <column datatype='string' name='Student' ordinal='5' />
+            <column datatype='string' name='Mode' ordinal='6' />
+            <column datatype='string' name='Source' ordinal='7' />
+            <column datatype='integer' name='Fee' ordinal='8' />
+            <column datatype='integer' name='Discount' ordinal='9' />
+            <column datatype='integer' name='Study Hours' ordinal='10' />
+            <column datatype='integer' name='Score' ordinal='11' />
+            <column datatype='string' name='Completed' ordinal='12' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:M351:no:A1:M351:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>2100</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Enrolment ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Enrolment ID]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Enrolment ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Enrol Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Enrol Date]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Enrol Date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Course Category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Course Category]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Course Category</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Course</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Course]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Course</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Student</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Student]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Student</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Mode</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Mode]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Mode</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Source</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Source]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Source</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Fee</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Fee]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Fee</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Discount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Discount]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Discount</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Study Hours</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Study Hours]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Study Hours</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Score]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Score</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Completed</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Completed]</local-name>
+            <parent-name>[Enrolments]</parent-name>
+            <remote-alias>Completed</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='integer' name='[Enrolment ID]' role='dimension' type='ordinal' />
+      <column caption='Enrolments' datatype='table' name='[__tableau_internal_object_id__].[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/rohit/AppData/Local/Temp/TableauTemp/#TableauTemp_047rdzp0lqg3vn1afpibc1xkaxvs.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/29/2026 01:48:57 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Enrolment ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Enrolment ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Enrolment ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Enrolments</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Enrol Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Enrol Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Enrol Date</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Enrolments</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>282</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Enrolments</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Course Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Course Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Course Category</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Enrolments</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Course</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Course]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Course</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Enrolments</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Student</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Student]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Student</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Enrolments</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Mode</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Mode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Mode</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Enrolments</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Source</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Source]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Source</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Enrolments</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Fee</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Fee]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Fee</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Enrolments</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Discount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Discount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Discount</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Enrolments</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Study Hours</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Study Hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Study Hours</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Enrolments</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>56</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Score</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Score</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Enrolments</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>67</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Completed</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Completed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Completed</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Enrolments</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Enrolments_1F1C6D0258824B16BF6830ECD289FE4C]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Enrolments' id='Enrolments_1F1C6D0258824B16BF6830ECD289FE4C'>
+            <properties context=''>
+              <relation connection='excel-direct.104mpdd10sx5301caqzz70fxzije' name='Enrolments' table='[Enrolments$]' type='table'>
+                <columns gridOrigin='A1:M351:no:A1:M351:1' lost='0' outcome='1' processed='2100'>
+                  <column datatype='integer' name='Enrolment ID' ordinal='0' />
+                  <column datatype='date' name='Enrol Date' ordinal='1' />
+                  <column datatype='string' name='City' ordinal='2' />
+                  <column datatype='string' name='Course Category' ordinal='3' />
+                  <column datatype='string' name='Course' ordinal='4' />
+                  <column datatype='string' name='Student' ordinal='5' />
+                  <column datatype='string' name='Mode' ordinal='6' />
+                  <column datatype='string' name='Source' ordinal='7' />
+                  <column datatype='integer' name='Fee' ordinal='8' />
+                  <column datatype='integer' name='Discount' ordinal='9' />
+                  <column datatype='integer' name='Study Hours' ordinal='10' />
+                  <column datatype='integer' name='Score' ordinal='11' />
+                  <column datatype='string' name='Completed' ordinal='12' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Admission_Funnel (Online_Courses_Practice_Data)' inline='true' name='federated.1nym7u81pwl6zg0zxahg81tt938i' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Online_Courses_Practice_Data' name='excel-direct.01d80g11k8veeq10xraq10jrsjia'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/DATA ANALYST/Tableau/Online_Courses dashboard/Online_Courses_Practice_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.01d80g11k8veeq10xraq10jrsjia' name='Admission_Funnel' table='[Admission_Funnel$]' type='table'>
+          <columns gridOrigin='A1:C6:no:A1:C6:0' header='yes' outcome='6'>
+            <column datatype='integer' name='Stage Order' ordinal='0' />
+            <column datatype='string' name='Stage' ordinal='1' />
+            <column datatype='integer' name='Students' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Admission_Funnel]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:C6:no:A1:C6:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Stage Order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Stage Order]</local-name>
+            <parent-name>[Admission_Funnel]</parent-name>
+            <remote-alias>Stage Order</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Admission!Funnel_54A245D722F34EE798A43A3B778F1D5C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Stage</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Stage]</local-name>
+            <parent-name>[Admission_Funnel]</parent-name>
+            <remote-alias>Stage</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Admission!Funnel_54A245D722F34EE798A43A3B778F1D5C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Students</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Students]</local-name>
+            <parent-name>[Admission_Funnel]</parent-name>
+            <remote-alias>Students</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Admission!Funnel_54A245D722F34EE798A43A3B778F1D5C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Stage]' role='dimension' type='nominal' />
+      <column caption='Admission_Funnel' datatype='table' name='[__tableau_internal_object_id__].[Admission!Funnel_54A245D722F34EE798A43A3B778F1D5C]' role='measure' type='quantitative' />
+      <column-instance column='[Stage]' derivation='None' name='[none:Stage:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/rohit/AppData/Local/Temp/TableauTemp/#TableauTemp_13blrfm1s5mosr19bg95v1dsaoxb.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/29/2026 01:55:56 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Stage Order</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Stage Order]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Stage Order</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Admission_Funnel</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Admission!Funnel_54A245D722F34EE798A43A3B778F1D5C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Stage</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Stage]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Stage</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Admission_Funnel</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Admission!Funnel_54A245D722F34EE798A43A3B778F1D5C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Students</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Students]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Students</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Admission_Funnel</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Admission!Funnel_54A245D722F34EE798A43A3B778F1D5C]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Stage:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Ad Viewed&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Website Visit&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Enrolled&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Demo Booked&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Demo Attended&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Admission_Funnel' id='Admission!Funnel_54A245D722F34EE798A43A3B778F1D5C'>
+            <properties context=''>
+              <relation connection='excel-direct.01d80g11k8veeq10xraq10jrsjia' name='Admission_Funnel' table='[Admission_Funnel$]' type='table'>
+                <columns gridOrigin='A1:C6:no:A1:C6:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='Stage Order' ordinal='0' />
+                  <column datatype='string' name='Stage' ordinal='1' />
+                  <column datatype='integer' name='Students' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Funnel'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Admission_Funnel (Online_Courses_Practice_Data)' name='federated.1nym7u81pwl6zg0zxahg81tt938i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1nym7u81pwl6zg0zxahg81tt938i'>
+            <column caption='-SUM([Stage Order])' datatype='integer' name='[Calculation_2186392759496705]' role='measure' type='quantitative' user:unnamed='Sheet 2'>
+              <calculation class='tableau' formula='-SUM([Stage Order])' />
+            </column>
+            <column caption='-SUM([Students])' datatype='integer' name='[Calculation_2186392760594435]' role='measure' type='quantitative' user:unnamed='Sheet 2'>
+              <calculation class='tableau' formula='-SUM([Students])' />
+            </column>
+            <column datatype='integer' name='[Stage Order]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Stage]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Students]' role='measure' type='quantitative' />
+            <column-instance column='[Stage]' derivation='None' name='[none:Stage:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Students]' derivation='Sum' name='[sum:Students:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2186392759496705]' derivation='User' name='[usr:Calculation_2186392759496705:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2186392760594435]' derivation='User' name='[usr:Calculation_2186392760594435:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]' direction='DESC' using='[federated.1nym7u81pwl6zg0zxahg81tt938i].[usr:Calculation_2186392759496705:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1nym7u81pwl6zg0zxahg81tt938i].[usr:Calculation_2186392760594435:qk]' field-type='quantitative' max='0' min='-25000' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.1nym7u81pwl6zg0zxahg81tt938i].[sum:Students:qk]' field-type='quantitative' max='25000' min='0' range-type='fixed' scope='cols' type='space' />
+            <format attr='display' class='0' field='[federated.1nym7u81pwl6zg0zxahg81tt938i].[usr:Calculation_2186392760594435:qk]' scope='cols' value='false' />
+            <format attr='display' class='0' field='[federated.1nym7u81pwl6zg0zxahg81tt938i].[sum:Students:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true'>&lt;</run>
+                <run bold='true'>[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]</run>
+                <run bold='true'>&gt;</run>
+                <run bold='true'>Æ&#10;</run>
+                <run bold='true'><![CDATA[<[federated.1nym7u81pwl6zg0zxahg81tt938i].[sum:Students:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1nym7u81pwl6zg0zxahg81tt938i].[sum:Students:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]' />
+              <text column='[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]' />
+              <text column='[federated.1nym7u81pwl6zg0zxahg81tt938i].[sum:Students:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true'>&lt;</run>
+                <run bold='true'>[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]</run>
+                <run bold='true'>&gt;</run>
+                <run bold='true'>Æ&#10;</run>
+                <run bold='true'><![CDATA[<[federated.1nym7u81pwl6zg0zxahg81tt938i].[sum:Students:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1nym7u81pwl6zg0zxahg81tt938i].[usr:Calculation_2186392760594435:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]</rows>
+        <cols>([federated.1nym7u81pwl6zg0zxahg81tt938i].[usr:Calculation_2186392760594435:qk] + [federated.1nym7u81pwl6zg0zxahg81tt938i].[sum:Students:qk])</cols>
+      </table>
+      <simple-id uuid='{0CB74247-6B88-4A47-9706-91E946D81409}' />
+    </worksheet>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{14075A90-DD11-4473-B84C-01409232DD90}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='63'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{87F49D05-D502-4561-AFE8-306628BBAB51}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Funnel'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='4' param='[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1nym7u81pwl6zg0zxahg81tt938i].[none:Stage:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{2EB74AAA-B389-4EA2-AE1B-C6D73776B7D0}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Funnel' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACFUlEQVR4nO3TMQEAIAzAMMC/5yFjRxMFfXpnZg5Eve0A2GQA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQD
+      kGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBp
+      BiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA
+      0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDN
+      AKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxA
+      mgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKR9Y+0F
+      fBUOM1sAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>

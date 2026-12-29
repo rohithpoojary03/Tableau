@@ -1,0 +1,21 @@
+Lollipop: Show the number of orders in each city. Each order is one row, so count the rows.
+
+Donut: Show each payment mode's share of order amount, with the total in the centre.
+
+Pie: Show the share of orders by customer type, with percentage labels.
+
+Scatter plot: Compare delivery minutes and rating for each order. Use both as dimensions or averages, and see whether slow deliveries get lower ratings.
+
+100% stacked column: For each year, show the cuisine mix of order amount as percentages.
+
+Filter: Show the top 3 cuisines by order amount in Bengaluru only. Think about which filter must apply first.
+
+Funnel: Show the drop-off from App Opened to Order Placed, in stage order.
+
+Parameter: Let the user choose N from 5 to 15 and show the top N customers by order amount.
+
+Set: Make a set of the top 3 cities by profit and compare their total with the other cities.
+
+Calculated field (IF): Label each order "Fast" (30 minutes or less), "Average" (31 to 45) or "Slow" (over 45), then show the average rating for each label.
+
+Dashboard: Combine the donut, the 100% stacked column and the calculated field chart on one screen. Add a City filter that changes all three.
