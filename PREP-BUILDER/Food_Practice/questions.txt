@@ -1,0 +1,17 @@
+Food delivery practice (made-up data)
+
+PREP BUILDER
+1. Union the three order files. How many rows do you get?
+2. Find and remove duplicate orders. How many rows remain?
+3. Clean Status, Amount (remove "Rs. ", make it a number) and blank Delivery Fee.
+4. Standardise customer City names into five cities.
+5. Join orders with customers, restaurants and partners. Check no orders are lost.
+6. Split "Rating / Comment" and left join ratings. How many orders have no rating?
+7. Calculate Delivery Minutes, and flag orders over 45 minutes as "Late".
+8. Pivot city_targets so you have City, Year and Target.
+
+TABLEAU
+9. Which city has the highest delivered sales? Which year grew the most?
+10. Which are the top 5 restaurants by commission earned?
+11. Does late delivery affect the average rating?
+12. Compare actual delivered sales with target by city and year, on one dashboard.

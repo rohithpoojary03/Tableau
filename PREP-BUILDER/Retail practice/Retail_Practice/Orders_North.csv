@@ -1,0 +1,241 @@
+Order ID,Customer ID,Region,State,City,Category,Product,Quantity,Discount,Sales,Profit,Order Day,Order Month,Order Year,Ship Day,Ship Month,Ship Year
+ORD-1001,C013,North,Punjab,Ludhiana,Office Supplies,Stapler,1,None,648.0,86.26,15,6,2023,17,6,2023
+ORD-1002,C031,North,Delhi,New Delhi,Furniture,Office Chair,4,0.2,8230.4,991.1,17,9,2023,19,9,2023
+ORD-1003,C075,North,Haryana,Gurugram,Furniture,Study Table,2,None,13454.0,-1078.53,31,1,2023,7,2,2023
+ORD-1004,C070,North,Haryana,Gurugram,Furniture,Office Chair,3,0.2,7634.4,979.99,24,4,2023,25,4,2023
+ORD-1005,C013,North,Haryana,Gurugram,Furniture,Bookshelf,1,None,5050.0,933.46,14,10,2023,21,10,2023
+ORD-1006,C041,North,Haryana,Gurugram,Furniture,Study Table,4,0.2,26774.4,3593.79,16,10,2023,17,10,2023
+ORD-1007,C074,North,Punjab,Ludhiana,Furniture,Study Table,2,None,5340.0,587.82,21,8,2023,24,8,2023
+ORD-1008,C066,North,Punjab,Ludhiana,Technology,Monitor,5,None,14170.0,-481.99,25,6,2023,1,7,2023
+ORD-1009,C074,North,Punjab,Ludhiana,Technology,Monitor,1,None,10043.0,362.04,25,6,2023,27,6,2023
+ORD-1010,C035,North,Punjab,Ludhiana,Office Supplies,Stapler,4,None,780.0,139.48,29,6,2023,4,7,2023
+ORD-1011,C092,North,Haryana,Gurugram,Office Supplies,Stapler,3,0.2,938.4,239.12,3,2,2023,4,2,2023
+ORD-1012,C008,North,Punjab,Ludhiana,Technology,Keyboard,2,None,17976.0,3726.3,27,6,2023,28,6,2023
+ORD-1013,C022,North,Delhi,New Delhi,Technology,Monitor,4,0.2,7104.0,430.91,8,3,2023,14,3,2023
+ORD-1014,C088,North,Punjab,Ludhiana,Office Supplies,Stapler,3,0.2,1120.8,317.29,23,5,2023,25,5,2023
+ORD-1015,C063,North,Delhi,New Delhi,Furniture,Bookshelf,2,None,4196.0,-113.56,19,3,2023,20,3,2023
+ORD-1016,C073,North,Delhi,New Delhi,Technology,Monitor,5,0.1,49009.5,13783.39,25,5,2023,26,5,2023
+ORD-1017,C116,North,Haryana,Gurugram,Office Supplies,Pen Set,6,None,3402.0,745.55,20,12,2023,27,12,2023
+ORD-1018,C052,North,Punjab,Ludhiana,Technology,Keyboard,1,0.2,9033.6,-214.6,20,7,2023,24,7,2023
+ORD-1019,C001,North,Delhi,New Delhi,Furniture,Bookshelf,3,None,8514.0,-336.25,17,4,2023,21,4,2023
+ORD-1020,C049,North,Haryana,Gurugram,Furniture,Office Chair,1,None,7030.0,1080.96,21,2,2023,24,2,2023
+ORD-1021,C060,North,Punjab,Ludhiana,Technology,Monitor,1,None,8896.0,832.08,27,6,2023,2,7,2023
+ORD-1022,C107,North,Delhi,New Delhi,Office Supplies,Pen Set,3,0.1,1593.0,-56.43,13,2,2023,15,2,2023
+ORD-1023,C039,North,Haryana,Gurugram,Technology,Headset,2,None,19104.0,4686.78,12,1,2023,14,1,2023
+ORD-1024,C099,North,Punjab,Ludhiana,Office Supplies,Notebook,3,None,1392.0,157.35,23,12,2023,30,12,2023
+ORD-1025,C031,North,Haryana,Gurugram,Furniture,Study Table,5,None,43015.0,8428.76,15,9,2023,18,9,2023
+ORD-1026,C102,North,Haryana,Gurugram,Technology,Monitor,3,None,4071.0,361.9,27,4,2023,29,4,2023
+ORD-1027,C011,North,Haryana,Gurugram,Technology,Keyboard,4,0.1,24746.4,-1463.43,10,4,2023,16,4,2023
+ORD-1028,C117,North,Punjab,Ludhiana,Furniture,Bookshelf,4,None,23708.0,891.49,29,8,2023,31,8,2023
+ORD-1029,C114,North,Haryana,Gurugram,Furniture,Office Chair,4,None,23664.0,1740.96,26,11,2023,27,11,2023
+ORD-1030,C096,North,Delhi,New Delhi,Office Supplies,Notebook,4,0.2,1635.2,310.56,22,11,2023,25,11,2023
+ORD-1031,C084,North,Delhi,New Delhi,Furniture,Office Chair,5,0.2,34424.0,4978.72,29,3,2023,31,3,2023
+ORD-1032,C002,North,Haryana,Gurugram,Technology,Headset,2,None,2500.0,399.67,2,11,2023,6,11,2023
+ORD-1033,C033,North,Delhi,New Delhi,Technology,Keyboard,2,None,2716.0,46.68,27,9,2023,3,10,2023
+ORD-1034,C008,North,Haryana,Gurugram,Technology,Headset,3,0.2,7312.8,303.58,4,5,2023,11,5,2023
+ORD-1035,C020,North,Haryana,Gurugram,Office Supplies,Pen Set,4,None,2576.0,268.47,23,8,2023,29,8,2023
+ORD-1036,C019,North,Delhi,New Delhi,Office Supplies,Stapler,1,None,276.0,40.75,14,8,2023,21,8,2023
+ORD-1037,C114,North,Delhi,New Delhi,Technology,Headset,6,0.2,12662.4,-978.44,3,3,2023,8,3,2023
+ORD-1038,C004,North,Delhi,New Delhi,Furniture,Office Chair,5,0.2,26404.0,2041.01,8,4,2023,11,4,2023
+ORD-1039,C066,North,Haryana,Gurugram,Office Supplies,Pen Set,2,0.1,1013.4,225.93,10,11,2023,15,11,2023
+ORD-1040,C018,North,Haryana,Gurugram,Office Supplies,Stapler,3,None,1674.0,-85.96,17,9,2023,19,9,2023
+ORD-1041,C028,North,Delhi,New Delhi,Office Supplies,Pen Set,2,0.2,278.4,5.88,15,8,2023,18,8,2023
+ORD-1042,C033,North,Delhi,New Delhi,Office Supplies,Notebook,6,0.1,1328.4,381.27,4,3,2023,11,3,2023
+ORD-1043,C107,North,Delhi,New Delhi,Technology,Keyboard,4,None,47364.0,-1677.33,23,4,2023,29,4,2023
+ORD-1044,C041,North,Punjab,Ludhiana,Technology,Keyboard,4,None,26968.0,5093.19,9,8,2023,14,8,2023
+ORD-1045,C043,North,Haryana,Gurugram,Technology,Headset,4,None,28788.0,4305.85,10,1,2023,13,1,2023
+ORD-1046,C035,North,Delhi,New Delhi,Furniture,Office Chair,1,None,4175.0,1095.35,20,9,2023,21,9,2023
+ORD-1047,C020,North,Delhi,New Delhi,Technology,Headset,6,0.1,40775.4,10914.29,3,4,2023,6,4,2023
+ORD-1048,C103,North,Haryana,Gurugram,Technology,Headset,1,0.1,1657.8,-44.2,20,10,2023,24,10,2023
+ORD-1049,C078,North,Delhi,New Delhi,Office Supplies,Notebook,1,0.1,166.5,-12.21,7,2,2023,10,2,2023
+ORD-1050,C080,North,Delhi,New Delhi,Technology,Keyboard,5,0.2,21152.0,-1749.65,4,3,2023,8,3,2023
+ORD-1051,C120,North,Delhi,New Delhi,Technology,Monitor,1,None,4205.0,636.92,3,5,2023,4,5,2023
+ORD-1052,C045,North,Delhi,New Delhi,Technology,Keyboard,4,None,21328.0,6351.47,29,9,2023,6,10,2023
+ORD-1053,C061,North,Delhi,New Delhi,Office Supplies,Notebook,5,None,3130.0,857.17,19,1,2023,20,1,2023
+ORD-1054,C107,North,Haryana,Gurugram,Technology,Monitor,6,0.2,47251.2,13614.25,24,2,2023,2,3,2023
+ORD-1055,C113,North,Delhi,New Delhi,Furniture,Bookshelf,3,None,26454.0,5066.94,7,6,2023,13,6,2023
+ORD-1056,C081,North,Punjab,Ludhiana,Furniture,Bookshelf,2,None,5158.0,1299.52,13,3,2023,17,3,2023
+ORD-1057,C086,North,Delhi,New Delhi,Furniture,Study Table,6,0.2,29491.2,4114.36,9,8,2023,11,8,2023
+ORD-1058,C058,North,Delhi,New Delhi,Technology,Keyboard,2,None,10614.0,56.22,21,12,2023,24,12,2023
+ORD-1059,C046,North,Punjab,Ludhiana,Furniture,Office Chair,1,0.1,3405.6,-339.1,18,6,2023,23,6,2023
+ORD-1060,C065,North,Punjab,Ludhiana,Technology,Keyboard,5,None,24830.0,-1580.66,15,7,2023,16,7,2023
+ORD-1061,C039,North,Punjab,Ludhiana,Office Supplies,Stapler,1,0.2,98.4,14.94,15,2,2023,17,2,2023
+ORD-1062,C042,North,Haryana,Gurugram,Furniture,Bookshelf,6,0.2,39652.8,11653.63,13,2,2023,18,2,2023
+ORD-1063,C106,North,Haryana,Gurugram,Office Supplies,Pen Set,6,None,864.0,221.86,18,3,2023,21,3,2023
+ORD-1064,C097,North,Haryana,Gurugram,Office Supplies,Pen Set,5,None,3180.0,405.11,18,11,2023,22,11,2023
+ORD-1065,C004,North,Haryana,Gurugram,Office Supplies,Notebook,6,None,1122.0,-52.47,9,1,2023,16,1,2023
+ORD-1066,C003,North,Punjab,Ludhiana,Technology,Headset,5,None,55925.0,6295.9,4,7,2023,5,7,2023
+ORD-1067,C120,North,Punjab,Ludhiana,Furniture,Bookshelf,4,None,32516.0,8426.29,6,5,2023,10,5,2023
+ORD-1068,C104,North,Haryana,Gurugram,Furniture,Office Chair,6,0.2,19512.0,4652.7,17,2,2023,23,2,2023
+ORD-1069,C109,North,Delhi,New Delhi,Furniture,Study Table,6,0.2,29020.8,-2011.26,1,5,2023,7,5,2023
+ORD-1070,C077,North,Delhi,New Delhi,Office Supplies,Notebook,6,None,1074.0,35.13,17,12,2023,20,12,2023
+ORD-1071,C062,North,Haryana,Gurugram,Technology,Keyboard,5,None,5520.0,520.64,30,11,2023,6,12,2023
+ORD-1072,C091,North,Haryana,Gurugram,Furniture,Bookshelf,6,0.2,21033.6,299.04,11,12,2023,12,12,2023
+ORD-1073,C120,North,Delhi,New Delhi,Office Supplies,Stapler,2,0.1,336.6,-31.3,27,8,2023,31,8,2023
+ORD-1074,C118,North,Haryana,Gurugram,Technology,Keyboard,3,0.2,10408.8,-730.23,23,8,2023,24,8,2023
+ORD-1075,C078,North,Haryana,Gurugram,Office Supplies,Pen Set,3,0.1,634.5,65.67,16,2,2023,18,2,2023
+ORD-1076,C004,North,Punjab,Ludhiana,Furniture,Office Chair,4,0.2,16729.6,-1648.93,27,2,2023,5,3,2023
+ORD-1077,C045,North,Punjab,Ludhiana,Technology,Monitor,3,None,23154.0,611.99,9,9,2023,15,9,2023
+ORD-1078,C092,North,Punjab,Ludhiana,Technology,Keyboard,4,None,16428.0,4281.57,19,6,2023,20,6,2023
+ORD-1079,C010,North,Punjab,Ludhiana,Furniture,Study Table,4,0.2,21843.2,5901.29,29,5,2023,1,6,2023
+ORD-1080,C037,North,Delhi,New Delhi,Technology,Headset,1,None,11745.0,3220.9,21,5,2023,28,5,2023
+ORD-1081,C101,North,Punjab,Ludhiana,Office Supplies,Stapler,3,None,1446.0,366.86,7,5,2024,10,5,2024
+ORD-1082,C120,North,Haryana,Gurugram,Office Supplies,Pen Set,2,None,300.0,19.31,19,11,2024,23,11,2024
+ORD-1083,C117,North,Delhi,New Delhi,Office Supplies,Pen Set,3,0.2,360.0,-17.67,10,11,2024,17,11,2024
+ORD-1084,C034,North,Punjab,Ludhiana,Technology,Monitor,3,0.1,31306.5,5084.12,29,8,2024,2,9,2024
+ORD-1085,C083,North,Haryana,Gurugram,Office Supplies,Notebook,4,None,1084.0,-75.81,3,6,2024,7,6,2024
+ORD-1086,C098,North,Punjab,Ludhiana,Office Supplies,Stapler,2,0.2,704.0,49.96,13,9,2024,20,9,2024
+ORD-1087,C012,North,Delhi,New Delhi,Furniture,Study Table,2,0.1,11795.4,-51.3,7,10,2024,9,10,2024
+ORD-1088,C053,North,Haryana,Gurugram,Furniture,Bookshelf,1,0.2,4108.8,450.6,12,5,2024,19,5,2024
+ORD-1089,C047,North,Punjab,Ludhiana,Furniture,Office Chair,4,0.1,24134.4,4216.31,11,7,2024,14,7,2024
+ORD-1090,C052,North,Delhi,New Delhi,Furniture,Bookshelf,3,None,15450.0,1210.4,27,9,2024,3,10,2024
+ORD-1091,C098,North,Delhi,New Delhi,Furniture,Study Table,1,0.2,6249.6,1795.59,8,6,2024,15,6,2024
+ORD-1092,C032,North,Delhi,New Delhi,Technology,Keyboard,5,0.2,33020.0,-346.04,7,9,2024,8,9,2024
+ORD-1093,C071,North,Haryana,Gurugram,Furniture,Office Chair,6,0.2,12940.8,-1287.01,18,3,2024,23,3,2024
+ORD-1094,C081,North,Haryana,Gurugram,Furniture,Study Table,6,0.1,16459.2,1831.93,5,3,2024,7,3,2024
+ORD-1095,C075,North,Delhi,New Delhi,Furniture,Office Chair,1,0.1,5666.4,312.97,11,8,2024,17,8,2024
+ORD-1096,C036,North,Haryana,Gurugram,Furniture,Study Table,1,0.1,5195.7,820.04,24,4,2024,1,5,2024
+ORD-1097,C053,North,Haryana,Gurugram,Furniture,Bookshelf,5,None,11195.0,1789.63,4,5,2024,8,5,2024
+ORD-1098,C033,North,Delhi,New Delhi,Technology,Keyboard,6,0.2,10694.4,1785.34,29,1,2024,30,1,2024
+ORD-1099,C054,North,Punjab,Ludhiana,Furniture,Study Table,6,0.1,42573.6,7366.37,8,7,2024,10,7,2024
+ORD-1100,C064,North,Punjab,Ludhiana,Office Supplies,Notebook,5,None,1550.0,38.26,11,4,2024,12,4,2024
+ORD-1101,C080,North,Punjab,Ludhiana,Furniture,Study Table,3,0.1,7808.4,1124.72,9,4,2024,11,4,2024
+ORD-1102,C007,North,Punjab,Ludhiana,Office Supplies,Notebook,1,None,502.0,-45.46,24,4,2024,28,4,2024
+ORD-1103,C051,North,Punjab,Ludhiana,Furniture,Study Table,6,None,21048.0,5457.05,1,11,2024,3,11,2024
+ORD-1104,C024,North,Delhi,New Delhi,Furniture,Bookshelf,2,0.1,6411.6,1759.04,9,6,2024,15,6,2024
+ORD-1105,C043,North,Punjab,Ludhiana,Office Supplies,Stapler,6,0.2,2313.6,-74.72,27,8,2024,28,8,2024
+ORD-1106,C072,North,Punjab,Ludhiana,Furniture,Office Chair,3,0.2,7231.2,376.4,2,1,2024,3,1,2024
+ORD-1107,C048,North,Punjab,Ludhiana,Furniture,Bookshelf,1,0.2,2882.4,771.91,7,6,2024,14,6,2024
+ORD-1108,C053,North,Punjab,Ludhiana,Office Supplies,Notebook,4,None,2984.0,670.59,8,4,2024,11,4,2024
+ORD-1109,C118,North,Punjab,Ludhiana,Furniture,Office Chair,4,None,34320.0,96.31,26,7,2024,27,7,2024
+ORD-1110,C006,North,Punjab,Ludhiana,Technology,Monitor,3,0.1,29721.6,5901.97,2,2,2024,7,2,2024
+ORD-1111,C106,North,Punjab,Ludhiana,Technology,Keyboard,1,None,1297.0,-74.05,19,12,2024,22,12,2024
+ORD-1112,C119,North,Punjab,Ludhiana,Technology,Monitor,4,0.2,9836.8,-263.87,26,8,2024,2,9,2024
+ORD-1113,C111,North,Haryana,Gurugram,Furniture,Study Table,5,None,23425.0,1975.02,4,6,2024,11,6,2024
+ORD-1114,C053,North,Haryana,Gurugram,Furniture,Office Chair,4,None,16100.0,2573.08,1,11,2024,2,11,2024
+ORD-1115,C010,North,Haryana,Gurugram,Technology,Monitor,2,0.2,4196.8,628.85,3,9,2024,8,9,2024
+ORD-1116,C030,North,Punjab,Ludhiana,Technology,Keyboard,6,0.2,17937.6,1197.09,16,4,2024,17,4,2024
+ORD-1117,C038,North,Delhi,New Delhi,Office Supplies,Stapler,5,None,2000.0,253.51,13,11,2024,19,11,2024
+ORD-1118,C024,North,Haryana,Gurugram,Technology,Keyboard,2,0.2,7924.8,-45.95,9,7,2024,12,7,2024
+ORD-1119,C032,North,Delhi,New Delhi,Technology,Headset,1,0.2,4018.4,444.13,24,5,2024,29,5,2024
+ORD-1120,C001,North,Delhi,New Delhi,Office Supplies,Stapler,4,None,816.0,206.55,28,11,2024,5,12,2024
+ORD-1121,C016,North,Punjab,Ludhiana,Technology,Keyboard,1,0.1,4243.5,-102.57,28,4,2024,5,5,2024
+ORD-1122,C078,North,Delhi,New Delhi,Technology,Monitor,5,None,41290.0,8670.87,25,10,2024,27,10,2024
+ORD-1123,C005,North,Delhi,New Delhi,Office Supplies,Stapler,5,0.1,1449.0,52.17,6,12,2024,7,12,2024
+ORD-1124,C002,North,Punjab,Ludhiana,Furniture,Study Table,5,None,43370.0,2758.24,23,1,2024,25,1,2024
+ORD-1125,C102,North,Haryana,Gurugram,Technology,Monitor,1,None,1415.0,168.69,9,7,2024,11,7,2024
+ORD-1126,C069,North,Delhi,New Delhi,Technology,Keyboard,6,None,68232.0,11000.59,2,2,2024,6,2,2024
+ORD-1127,C007,North,Punjab,Ludhiana,Technology,Monitor,3,0.1,20911.5,4143.3,22,7,2024,28,7,2024
+ORD-1128,C094,North,Punjab,Ludhiana,Furniture,Study Table,3,None,15600.0,-289.12,1,7,2024,5,7,2024
+ORD-1129,C074,North,Delhi,New Delhi,Technology,Monitor,1,None,7555.0,637.36,4,1,2024,8,1,2024
+ORD-1130,C104,North,Delhi,New Delhi,Furniture,Study Table,5,None,36240.0,-2333.41,24,3,2024,26,3,2024
+ORD-1131,C037,North,Haryana,Gurugram,Office Supplies,Notebook,2,None,912.0,98.92,14,11,2024,17,11,2024
+ORD-1132,C108,North,Punjab,Ludhiana,Technology,Keyboard,2,0.1,5355.0,1554.12,4,2,2024,5,2,2024
+ORD-1133,C116,North,Delhi,New Delhi,Office Supplies,Pen Set,6,0.2,902.4,133.68,4,9,2024,7,9,2024
+ORD-1134,C024,North,Delhi,New Delhi,Office Supplies,Pen Set,4,None,2336.0,-29.77,23,3,2024,29,3,2024
+ORD-1135,C032,North,Delhi,New Delhi,Technology,Headset,3,None,10044.0,2272.55,23,7,2024,28,7,2024
+ORD-1136,C050,North,Haryana,Gurugram,Office Supplies,Pen Set,1,0.1,198.0,16.29,8,4,2024,9,4,2024
+ORD-1137,C032,North,Punjab,Ludhiana,Office Supplies,Stapler,4,0.1,2505.6,139.52,17,11,2024,24,11,2024
+ORD-1138,C080,North,Haryana,Gurugram,Technology,Monitor,2,None,1914.0,164.81,7,7,2024,11,7,2024
+ORD-1139,C014,North,Haryana,Gurugram,Technology,Keyboard,2,0.2,11934.4,-580.22,16,8,2024,23,8,2024
+ORD-1140,C082,North,Delhi,New Delhi,Technology,Keyboard,5,None,7830.0,-525.42,8,8,2024,11,8,2024
+ORD-1141,C115,North,Haryana,Gurugram,Office Supplies,Stapler,1,None,616.0,99.24,9,6,2024,16,6,2024
+ORD-1142,C017,North,Delhi,New Delhi,Office Supplies,Stapler,6,None,1788.0,27.09,10,3,2024,11,3,2024
+ORD-1143,C097,North,Haryana,Gurugram,Furniture,Study Table,1,0.1,6300.0,-229.91,25,3,2024,31,3,2024
+ORD-1144,C076,North,Punjab,Ludhiana,Furniture,Study Table,3,0.2,8894.4,1301.66,10,11,2024,13,11,2024
+ORD-1145,C021,North,Punjab,Ludhiana,Furniture,Bookshelf,2,None,10610.0,2913.1,1,5,2024,4,5,2024
+ORD-1146,C068,North,Punjab,Ludhiana,Furniture,Office Chair,3,None,24879.0,3844.49,13,12,2024,16,12,2024
+ORD-1147,C069,North,Punjab,Ludhiana,Office Supplies,Pen Set,5,None,1790.0,434.33,3,7,2024,10,7,2024
+ORD-1148,C043,North,Punjab,Ludhiana,Technology,Keyboard,5,None,34010.0,2615.8,9,7,2024,12,7,2024
+ORD-1149,C082,North,Haryana,Gurugram,Furniture,Bookshelf,3,0.1,12258.0,3326.62,31,3,2024,5,4,2024
+ORD-1150,C038,North,Delhi,New Delhi,Office Supplies,Pen Set,1,None,252.0,37.86,9,6,2024,15,6,2024
+ORD-1151,C079,North,Punjab,Ludhiana,Furniture,Bookshelf,2,0.2,6177.6,-505.12,1,8,2024,6,8,2024
+ORD-1152,C046,North,Haryana,Gurugram,Technology,Headset,3,None,28410.0,-292.52,28,1,2024,29,1,2024
+ORD-1153,C107,North,Haryana,Gurugram,Furniture,Study Table,2,0.1,12799.8,-467.84,25,10,2024,28,10,2024
+ORD-1154,C009,North,Delhi,New Delhi,Office Supplies,Pen Set,2,0.2,316.8,-13.34,8,1,2024,15,1,2024
+ORD-1155,C083,North,Punjab,Ludhiana,Technology,Headset,3,None,5457.0,1402.83,6,12,2024,13,12,2024
+ORD-1156,C022,North,Haryana,Gurugram,Technology,Keyboard,5,0.2,19884.0,-1638.43,31,10,2024,6,11,2024
+ORD-1157,C117,North,Punjab,Ludhiana,Furniture,Office Chair,2,None,4956.0,-471.12,29,9,2024,30,9,2024
+ORD-1158,C078,North,Delhi,New Delhi,Furniture,Bookshelf,4,None,24980.0,2567.43,9,10,2024,15,10,2024
+ORD-1159,C039,North,Haryana,Gurugram,Furniture,Bookshelf,5,0.1,11349.0,-914.77,24,11,2024,28,11,2024
+ORD-1160,C117,North,Haryana,Gurugram,Furniture,Study Table,4,0.2,25932.8,-1758.47,1,9,2024,7,9,2024
+ORD-1161,C083,North,Delhi,New Delhi,Furniture,Office Chair,1,0.1,3511.8,-178.03,2,12,2025,6,12,2025
+ORD-1162,C071,North,Punjab,Ludhiana,Office Supplies,Pen Set,1,0.1,675.9,50.3,22,12,2025,29,12,2025
+ORD-1163,C002,North,Punjab,Ludhiana,Office Supplies,Notebook,2,None,1238.0,5.13,25,9,2025,28,9,2025
+ORD-1164,C113,North,Haryana,Gurugram,Furniture,Study Table,2,0.1,6429.6,202.03,1,5,2025,8,5,2025
+ORD-1165,C108,North,Haryana,Gurugram,Office Supplies,Pen Set,6,0.2,2798.4,501.05,3,5,2025,7,5,2025
+ORD-1166,C028,North,Haryana,Gurugram,Furniture,Study Table,5,0.1,38092.5,5677.64,14,1,2025,18,1,2025
+ORD-1167,C014,North,Delhi,New Delhi,Furniture,Bookshelf,1,None,2916.0,791.93,9,2,2025,14,2,2025
+ORD-1168,C089,North,Haryana,Gurugram,Furniture,Bookshelf,1,None,3133.0,481.08,26,6,2025,28,6,2025
+ORD-1169,C105,North,Haryana,Gurugram,Furniture,Bookshelf,1,0.1,3268.8,838.49,23,12,2025,24,12,2025
+ORD-1170,C027,North,Haryana,Gurugram,Technology,Keyboard,1,None,4270.0,-369.17,3,2,2025,10,2,2025
+ORD-1171,C017,North,Haryana,Gurugram,Office Supplies,Notebook,3,0.2,484.8,105.1,21,11,2025,22,11,2025
+ORD-1172,C003,North,Punjab,Ludhiana,Technology,Monitor,3,0.2,12427.2,33.32,27,11,2025,29,11,2025
+ORD-1173,C080,North,Haryana,Gurugram,Technology,Headset,3,0.2,13468.8,-1179.97,25,5,2025,26,5,2025
+ORD-1174,C091,North,Punjab,Ludhiana,Office Supplies,Notebook,1,0.1,522.0,60.11,31,7,2025,1,8,2025
+ORD-1175,C001,North,Delhi,New Delhi,Office Supplies,Pen Set,3,None,1638.0,-31.43,21,4,2025,27,4,2025
+ORD-1176,C064,North,Punjab,Ludhiana,Technology,Headset,1,0.2,3138.4,122.0,28,1,2025,29,1,2025
+ORD-1177,C030,North,Haryana,Gurugram,Furniture,Study Table,3,None,23190.0,-781.12,21,9,2025,24,9,2025
+ORD-1178,C042,North,Delhi,New Delhi,Technology,Monitor,6,None,67128.0,-4157.95,22,11,2025,29,11,2025
+ORD-1179,C027,North,Delhi,New Delhi,Technology,Monitor,6,None,41964.0,221.49,22,7,2025,28,7,2025
+ORD-1180,C017,North,Delhi,New Delhi,Technology,Headset,6,None,50706.0,6978.94,7,10,2025,12,10,2025
+ORD-1181,C042,North,Haryana,Gurugram,Office Supplies,Pen Set,1,0.1,625.5,-23.69,19,12,2025,26,12,2025
+ORD-1182,C057,North,Haryana,Gurugram,Office Supplies,Pen Set,3,None,1722.0,360.54,19,8,2025,25,8,2025
+ORD-1183,C025,North,Delhi,New Delhi,Technology,Monitor,4,None,36872.0,759.68,24,10,2025,26,10,2025
+ORD-1184,C067,North,Haryana,Gurugram,Furniture,Study Table,2,0.1,12488.4,-444.96,13,11,2025,15,11,2025
+ORD-1185,C014,North,Punjab,Ludhiana,Office Supplies,Notebook,1,None,773.0,41.5,17,6,2025,19,6,2025
+ORD-1186,C026,North,Punjab,Ludhiana,Office Supplies,Notebook,3,0.2,912.0,141.54,17,3,2025,24,3,2025
+ORD-1187,C052,North,Delhi,New Delhi,Technology,Monitor,4,None,4424.0,784.71,24,2,2025,27,2,2025
+ORD-1188,C078,North,Punjab,Ludhiana,Technology,Headset,1,None,5114.0,316.48,14,9,2025,20,9,2025
+ORD-1189,C086,North,Punjab,Ludhiana,Office Supplies,Pen Set,5,0.2,1336.0,215.09,5,5,2025,12,5,2025
+ORD-1190,C016,North,Haryana,Gurugram,Furniture,Study Table,6,None,43530.0,3178.19,25,11,2025,1,12,2025
+ORD-1191,C052,North,Haryana,Gurugram,Furniture,Bookshelf,4,None,33636.0,6224.48,14,5,2025,20,5,2025
+ORD-1192,C110,North,Punjab,Ludhiana,Technology,Monitor,4,None,44332.0,4756.86,22,3,2025,25,3,2025
+ORD-1193,C107,North,Delhi,New Delhi,Office Supplies,Stapler,3,None,1494.0,393.34,5,12,2025,12,12,2025
+ORD-1194,C067,North,Punjab,Ludhiana,Office Supplies,Stapler,2,None,608.0,-36.22,24,2,2025,25,2,2025
+ORD-1195,C003,North,Haryana,Gurugram,Furniture,Bookshelf,6,0.2,29736.0,6453.51,22,10,2025,26,10,2025
+ORD-1196,C088,North,Punjab,Ludhiana,Technology,Keyboard,6,0.2,20841.6,1187.91,9,7,2025,14,7,2025
+ORD-1197,C036,North,Haryana,Gurugram,Technology,Monitor,6,None,30216.0,1809.14,4,3,2025,10,3,2025
+ORD-1198,C034,North,Punjab,Ludhiana,Technology,Keyboard,6,0.1,56187.0,-574.74,7,1,2025,8,1,2025
+ORD-1199,C017,North,Delhi,New Delhi,Technology,Keyboard,4,None,14380.0,3218.66,25,7,2025,30,7,2025
+ORD-1200,C046,North,Punjab,Ludhiana,Office Supplies,Pen Set,5,None,1245.0,193.62,21,11,2025,23,11,2025
+ORD-1201,C046,North,Punjab,Ludhiana,Office Supplies,Notebook,6,None,3480.0,24.25,31,7,2025,4,8,2025
+ORD-1202,C001,North,Punjab,Ludhiana,Technology,Headset,6,None,52740.0,11579.87,12,7,2025,18,7,2025
+ORD-1203,C055,North,Haryana,Gurugram,Technology,Headset,3,0.2,21225.6,3288.28,3,7,2025,5,7,2025
+ORD-1204,C106,North,Delhi,New Delhi,Technology,Headset,4,None,9188.0,2410.22,4,12,2025,7,12,2025
+ORD-1205,C002,North,Punjab,Ludhiana,Office Supplies,Notebook,5,None,3865.0,1084.93,13,3,2025,18,3,2025
+ORD-1206,C024,North,Punjab,Ludhiana,Office Supplies,Stapler,1,None,339.0,13.08,2,12,2025,5,12,2025
+ORD-1207,C116,North,Punjab,Ludhiana,Office Supplies,Pen Set,2,None,1568.0,337.48,20,3,2025,22,3,2025
+ORD-1208,C086,North,Punjab,Ludhiana,Office Supplies,Notebook,2,None,1098.0,133.98,2,6,2025,4,6,2025
+ORD-1209,C008,North,Delhi,New Delhi,Furniture,Study Table,4,0.2,21004.8,1824.01,16,5,2025,20,5,2025
+ORD-1210,C077,North,Punjab,Ludhiana,Furniture,Bookshelf,4,None,25676.0,-2499.75,15,3,2025,21,3,2025
+ORD-1211,C048,North,Haryana,Gurugram,Office Supplies,Stapler,4,0.1,2073.6,140.02,14,6,2025,18,6,2025
+ORD-1212,C079,North,Delhi,New Delhi,Office Supplies,Notebook,3,None,363.0,62.81,13,12,2025,14,12,2025
+ORD-1213,C005,North,Delhi,New Delhi,Office Supplies,Notebook,4,0.2,790.4,148.02,19,6,2025,26,6,2025
+ORD-1214,C061,North,Punjab,Ludhiana,Furniture,Bookshelf,6,0.1,25898.4,3150.55,17,11,2025,19,11,2025
+ORD-1215,C007,North,Punjab,Ludhiana,Technology,Monitor,4,0.1,35917.2,616.09,18,4,2025,21,4,2025
+ORD-1216,C084,North,Punjab,Ludhiana,Office Supplies,Stapler,3,0.1,831.6,180.27,10,9,2025,14,9,2025
+ORD-1217,C082,North,Punjab,Ludhiana,Office Supplies,Notebook,3,None,2100.0,448.74,19,6,2025,21,6,2025
+ORD-1218,C039,North,Haryana,Gurugram,Office Supplies,Notebook,4,None,2032.0,-198.15,21,1,2025,25,1,2025
+ORD-1219,C117,North,Punjab,Ludhiana,Office Supplies,Pen Set,6,None,3672.0,531.32,8,4,2025,15,4,2025
+ORD-1220,C006,North,Haryana,Gurugram,Office Supplies,Pen Set,6,None,1902.0,291.84,12,11,2025,14,11,2025
+ORD-1221,C054,North,Delhi,New Delhi,Furniture,Office Chair,6,None,13812.0,3668.92,17,11,2025,24,11,2025
+ORD-1222,C024,North,Punjab,Ludhiana,Furniture,Study Table,3,0.1,12079.8,-1042.53,2,12,2025,3,12,2025
+ORD-1223,C073,North,Haryana,Gurugram,Office Supplies,Pen Set,5,None,3045.0,-256.54,11,1,2025,15,1,2025
+ORD-1224,C009,North,Punjab,Ludhiana,Office Supplies,Notebook,6,0.2,2673.6,459.82,2,3,2025,9,3,2025
+ORD-1225,C014,North,Haryana,Gurugram,Furniture,Office Chair,4,0.2,20784.0,3279.76,1,11,2025,6,11,2025
+ORD-1226,C088,North,Haryana,Gurugram,Furniture,Bookshelf,4,None,8304.0,-426.26,19,4,2025,21,4,2025
+ORD-1227,C093,North,Delhi,New Delhi,Furniture,Bookshelf,4,None,17024.0,-52.64,15,2,2025,17,2,2025
+ORD-1228,C038,North,Punjab,Ludhiana,Office Supplies,Pen Set,6,None,1116.0,137.26,6,4,2025,7,4,2025
+ORD-1229,C008,North,Haryana,Gurugram,Technology,Keyboard,1,None,1086.0,275.12,13,9,2025,17,9,2025
+ORD-1230,C094,North,Haryana,Gurugram,Furniture,Bookshelf,4,0.1,16412.4,-551.48,18,12,2025,25,12,2025
+ORD-1231,C087,North,Delhi,New Delhi,Technology,Keyboard,3,0.2,20632.8,-867.35,7,9,2025,12,9,2025
+ORD-1232,C050,North,Haryana,Gurugram,Furniture,Study Table,6,0.2,28353.6,7881.42,1,3,2025,4,3,2025
+ORD-1233,C093,North,Punjab,Ludhiana,Technology,Keyboard,1,0.1,9742.5,2265.28,18,10,2025,21,10,2025
+ORD-1234,C050,North,Punjab,Ludhiana,Office Supplies,Pen Set,4,None,1940.0,97.93,4,11,2025,11,11,2025
+ORD-1235,C034,North,Punjab,Ludhiana,Technology,Monitor,6,None,37002.0,2553.14,30,4,2025,7,5,2025
+ORD-1236,C109,North,Delhi,New Delhi,Technology,Headset,2,None,10772.0,1872.77,28,10,2025,4,11,2025
+ORD-1237,C049,North,Haryana,Gurugram,Furniture,Office Chair,5,0.2,34128.0,7340.12,13,9,2025,16,9,2025
+ORD-1238,C091,North,Haryana,Gurugram,Furniture,Office Chair,6,0.2,27892.8,7542.2,30,4,2025,3,5,2025
+ORD-1239,C104,North,Delhi,New Delhi,Technology,Monitor,4,None,38736.0,8090.65,28,10,2025,4,11,2025
+ORD-1240,C065,North,Haryana,Gurugram,Office Supplies,Pen Set,3,0.1,1587.6,-30.56,30,4,2025,4,5,2025

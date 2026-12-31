@@ -1,0 +1,71 @@
+Order ID,Order Date,Ship Date,Customer ID,State,City,Category,Product,Quantity,Discount,Sales,Profit
+ORD-1631,2023-08-12,2023-08-15,C071,Karnataka,Bengaluru,Office Supplies,Pen Set,6,0.0,1482.0,398.33
+ORD-1632,2023-02-15,2023-02-22,C110,Karnataka,Bengaluru,Technology,Headset,2,0.0,18080.0,981.81
+ORD-1633,2023-02-17,2023-02-23,C005,Kerala,Kochi,Furniture,Office Chair,5,0.0,22355.0,-1735.23
+ORD-1634,2023-03-05,2023-03-06,C060,Karnataka,Bengaluru,Technology,Keyboard,6,0.0,16440.0,-939.63
+ORD-1635,2023-04-12,2023-04-17,C110,Tamil Nadu,Chennai,Office Supplies,Stapler,2,0.1,401.4,12.09
+ORD-1636,2023-07-29,2023-08-01,C091,Tamil Nadu,Chennai,Furniture,Office Chair,4,0.0,30060.0,-1015.28
+ORD-1637,2023-03-19,2023-03-26,C068,Tamil Nadu,Chennai,Office Supplies,Pen Set,6,0.0,3336.0,574.73
+ORD-1638,2023-01-18,2023-01-25,C057,Tamil Nadu,Chennai,Office Supplies,Notebook,5,0.0,2810.0,394.54
+ORD-1639,2023-06-22,2023-06-28,C067,Tamil Nadu,Chennai,Office Supplies,Notebook,2,0.0,1348.0,133.05
+ORD-1640,2023-12-19,2023-12-23,C103,Karnataka,Bengaluru,Office Supplies,Pen Set,6,0.0,3672.0,388.99
+ORD-1641,2023-01-03,2023-01-10,C049,Tamil Nadu,Chennai,Technology,Headset,6,0.0,61416.0,10138.4
+ORD-1642,2023-06-20,2023-06-24,C025,Kerala,Kochi,Office Supplies,Stapler,2,0.1,873.0,259.63
+ORD-1643,2023-04-19,2023-04-26,C083,Kerala,Kochi,Office Supplies,Pen Set,1,0.1,382.5,1.88
+ORD-1644,2023-11-09,2023-11-12,C110,Karnataka,Bengaluru,Office Supplies,Notebook,5,0.2,1524.0,147.55
+ORD-1645,2023-01-24,2023-01-26,C076,Tamil Nadu,Chennai,Furniture,Bookshelf,5,0.2,17636.0,1250.61
+ORD-1646,2023-01-03,2023-01-04,C113,Kerala,Kochi,Furniture,Office Chair,1,0.2,3412.8,486.18
+ORD-1647,2023-08-11,2023-08-15,C048,Kerala,Kochi,Technology,Keyboard,1,0.2,9222.4,-790.6
+ORD-1648,2023-06-03,2023-06-05,C027,Karnataka,Bengaluru,Office Supplies,Pen Set,3,0.1,1293.3,358.54
+ORD-1649,2023-09-27,2023-10-01,C083,Kerala,Kochi,Office Supplies,Stapler,6,0.1,3061.8,185.25
+ORD-1650,2023-12-24,2023-12-28,C087,Karnataka,Bengaluru,Furniture,Study Table,6,0.0,51876.0,-4076.89
+ORD-1651,2023-10-04,2023-10-10,C034,Kerala,Kochi,Furniture,Bookshelf,3,0.2,9696.0,-840.6
+ORD-1652,2023-09-02,2023-09-03,C077,Karnataka,Bengaluru,Furniture,Study Table,1,0.0,5805.0,1453.74
+ORD-1653,2023-02-11,2023-02-17,C083,Tamil Nadu,Chennai,Technology,Keyboard,5,0.0,15690.0,2479.52
+ORD-1654,2023-09-14,2023-09-17,C110,Tamil Nadu,Chennai,Furniture,Office Chair,2,0.0,11764.0,0.87
+ORD-1655,2023-02-01,2023-02-03,C050,Karnataka,Bengaluru,Office Supplies,Pen Set,3,0.0,2235.0,334.93
+ORD-1656,2023-08-16,2023-08-18,C096,Karnataka,Bengaluru,Technology,Monitor,4,0.1,6804.0,-48.9
+ORD-1657,2023-08-26,2023-08-30,C088,Kerala,Kochi,Furniture,Office Chair,3,0.0,18795.0,2286.34
+ORD-1658,2023-07-27,2023-07-29,C073,Karnataka,Bengaluru,Technology,Monitor,4,0.2,16921.6,-1022.67
+ORD-1659,2023-09-12,2023-09-19,C048,Kerala,Kochi,Technology,Monitor,2,0.1,4431.6,1258.18
+ORD-1660,2023-03-13,2023-03-17,C071,Kerala,Kochi,Technology,Keyboard,3,0.2,24876.0,635.38
+ORD-1661,2023-01-15,2023-01-18,C081,Karnataka,Bengaluru,Technology,Monitor,1,0.1,7522.2,941.85
+ORD-1662,2023-12-17,2023-12-23,C111,Tamil Nadu,Chennai,Technology,Headset,6,0.0,58800.0,9875.76
+ORD-1663,2023-07-04,2023-07-06,C032,Kerala,Kochi,Furniture,Bookshelf,3,0.1,21097.8,6100.53
+ORD-1664,2023-02-02,2023-02-06,C066,Karnataka,Bengaluru,Furniture,Bookshelf,5,0.0,18425.0,3040.72
+ORD-1665,2023-05-02,2023-05-08,C087,Karnataka,Bengaluru,Office Supplies,Pen Set,3,0.0,891.0,165.08
+ORD-1666,2023-01-01,2023-01-04,C115,Karnataka,Bengaluru,Technology,Headset,1,0.1,5425.2,961.64
+ORD-1667,2023-09-21,2023-09-25,C074,Tamil Nadu,Chennai,Office Supplies,Notebook,5,0.0,565.0,166.83
+ORD-1668,2023-04-25,2023-04-26,C050,Karnataka,Bengaluru,Furniture,Study Table,3,0.1,20325.6,6037.97
+ORD-1669,2023-01-14,2023-01-15,C066,Kerala,Kochi,Office Supplies,Notebook,4,0.0,1504.0,106.97
+ORD-1670,2023-12-05,2023-12-06,C048,Karnataka,Bengaluru,Furniture,Bookshelf,4,0.2,10620.8,490.57
+ORD-1671,2023-03-10,2023-03-13,C021,Tamil Nadu,Chennai,Technology,Keyboard,5,0.0,17815.0,-717.12
+ORD-1672,2023-10-29,2023-11-05,C064,Karnataka,Bengaluru,Furniture,Study Table,3,0.0,19773.0,1687.26
+ORD-1673,2023-01-08,2023-01-14,C119,Karnataka,Bengaluru,Furniture,Office Chair,4,0.0,15756.0,-50.97
+ORD-1674,2023-07-02,2023-07-04,C043,Karnataka,Bengaluru,Technology,Monitor,5,0.2,31736.0,6539.03
+ORD-1675,2023-04-24,2023-04-30,C078,Karnataka,Bengaluru,Technology,Keyboard,5,0.0,7580.0,-157.01
+ORD-1676,2023-05-14,2023-05-15,C097,Tamil Nadu,Chennai,Furniture,Study Table,3,0.0,16410.0,-1154.03
+ORD-1677,2023-08-17,2023-08-19,C042,Kerala,Kochi,Furniture,Office Chair,2,0.1,9968.4,1819.05
+ORD-1678,2023-08-08,2023-08-10,C095,Kerala,Kochi,Furniture,Bookshelf,4,0.0,35768.0,7042.09
+ORD-1679,2023-11-17,2023-11-24,C007,Karnataka,Bengaluru,Technology,Keyboard,5,0.0,31970.0,3464.45
+ORD-1680,2023-04-08,2023-04-13,C034,Tamil Nadu,Chennai,Furniture,Bookshelf,2,0.0,11098.0,905.0
+ORD-1681,2023-05-03,2023-05-07,C026,Karnataka,Bengaluru,Office Supplies,Stapler,2,0.2,324.8,-21.07
+ORD-1682,2023-12-18,2023-12-21,C086,Tamil Nadu,Chennai,Technology,Monitor,2,0.1,21124.8,-231.6
+ORD-1683,2023-07-25,2023-07-29,C010,Kerala,Kochi,Technology,Keyboard,1,0.0,2289.0,268.28
+ORD-1684,2023-05-15,2023-05-21,C025,Karnataka,Bengaluru,Technology,Keyboard,5,0.2,20180.0,3388.82
+ORD-1685,2023-09-11,2023-09-16,C019,Tamil Nadu,Chennai,Technology,Keyboard,1,0.2,2383.2,222.76
+ORD-1686,2023-03-07,2023-03-13,C093,Kerala,Kochi,Furniture,Office Chair,6,0.0,40416.0,8720.77
+ORD-1687,2023-02-08,2023-02-09,C093,Tamil Nadu,Chennai,Furniture,Study Table,1,0.0,6775.0,265.51
+ORD-1688,2023-12-23,2023-12-30,C057,Tamil Nadu,Chennai,Technology,Monitor,6,0.1,19170.0,-539.44
+ORD-1689,2023-03-09,2023-03-10,C117,Kerala,Kochi,Office Supplies,Notebook,4,0.0,3008.0,492.14
+ORD-1690,2023-05-14,2023-05-20,C029,Karnataka,Bengaluru,Furniture,Office Chair,4,0.0,30000.0,-1163.95
+ORD-1691,2023-07-01,2023-07-02,C101,Tamil Nadu,Chennai,Office Supplies,Pen Set,3,0.2,1821.6,206.34
+ORD-1692,2023-06-09,2023-06-14,C048,Karnataka,Bengaluru,Technology,Monitor,6,0.1,16038.0,1671.14
+ORD-1693,2023-10-29,2023-10-31,C003,Kerala,Kochi,Technology,Monitor,6,0.0,54930.0,3949.16
+ORD-1694,2023-11-03,2023-11-05,C099,Karnataka,Bengaluru,Office Supplies,Pen Set,3,0.1,596.7,108.28
+ORD-1695,2023-07-11,2023-07-16,C038,Tamil Nadu,Chennai,Furniture,Study Table,6,0.2,30988.8,1884.46
+ORD-1696,2023-01-17,2023-01-24,C111,Tamil Nadu,Chennai,Technology,Monitor,3,0.0,24918.0,4577.45
+ORD-1697,2023-08-21,2023-08-24,C101,Karnataka,Bengaluru,Technology,Monitor,6,0.0,28380.0,4592.92
+ORD-1698,2023-12-13,2023-12-16,C071,Kerala,Kochi,Technology,Keyboard,6,0.0,32214.0,1182.45
+ORD-1699,2023-07-29,2023-07-30,C044,Tamil Nadu,Chennai,Office Supplies,Stapler,5,0.1,1503.0,133.6
+ORD-1700,2023-04-06,2023-04-10,C006,Karnataka,Bengaluru,Technology,Headset,2,0.1,15987.6,-760.11
